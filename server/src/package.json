@@ -1,1 +1,13 @@
-
+{
+  "name": "gta-sa-online-ps3",
+  "version": "1.0.0",
+  "description": "Multiplayer online para GTA San Andreas PS3",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
